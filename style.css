@@ -1,0 +1,10 @@
+body {
+    background-color: #EFDECD;   /* Blue background */
+    color: #4B3621;              /* White text */
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #4B3621;              /* Cyan heading */
+}
